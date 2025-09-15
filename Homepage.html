@@ -1,26 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="Homepage.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Homepage.css" />
     <title>Home Page</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <nav>
-            <img class="logo" src="images/thegym-logo.jpg"/>
-                <a href="">Home</a>
-                <a href="">About</a>
-                <a href="">Services</a>
-                <a href="">Our Trainers</a>
-                <a href="">Contact Us</a>
-                <a href="">Book Slot</a>  
-        </nav>
+      <nav>
+        <img class="logo" src="images/thegym-logo.jpg" />
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="anchor_links">
+          <a href="">Home</a>
+          <a href="">About</a>
+          <a href="">Services</a>
+          <a href="">Our Trainers</a>
+          <a href="">Contact Us</a>
+          <a href="">Book Slot</a>
+        </div>
+      </nav>
     </header>
     <body>
-        <img class="home-logo" src="images/360_F_350818949_lJTfzSTDr79e9Kn55PUVZjN19ct20uGc.jpg" alt="">
+      <div class="slogan">
+        <img
+          class="home-logo"
+          src="images/360_F_350818949_lJTfzSTDr79e9Kn55PUVZjN19ct20uGc.jpg"
+          alt=""
+        />
+        <div class="slogan-text">
+          <h2>Push beyond limits, break every barrier,</h2>
+          <h2>and discover the power within you.</h2>
+        </div>
+        <button class="btn-text">Explore More<span>➜</span></button>
+        <button
+          class="btn-text2"
+          onclick="document.getElementById('trial').scrollIntoView({behavior:'smooth'})"
+        >
+          3 Day Free Trial<span>➜</span>
+        </button>
+      </div>
+      <div class="text-content">
+        <h1 style="color: red">WELCOME TO THE GYM!</h1>
+        <h4 style="font-weight: bolder">
+          Take care of your body. It's the only place you have to live.
+        </h4>
+      </div>
+      <div class="pics">
+        <div class="images">
+          <h3 class="img-text">Kick Boxing</h3>
+          <img src="images/the-gym-kikboxing.jpg" />
+        </div>
+        <div class="images">
+          <h3 class="img-text">AEROBCS</h3>
+          <img src="images/the-gym-aerobic.jpg" />
+        </div>
+        <div class="images">
+          <h3 class="img-text">STRENGTH</h3>
+          <img src="images/the-gym-strength.jpg" />
+        </div>
+      </div>
+      <div class="pics">
+        <div class="images">
+          <h3 class="img-text">FREE WEIGHTS</h3>
+          <img src="images/the-gym-free-weight.jpg" />
+        </div>
+        <div class="images">
+          <h3 class="img-text">ZUMBA</h3>
+          <img src="images/the-gym-zumba.jpg" />
+        </div>
+        <div class="images">
+          <h3 class="img-text">POWER YOGA</h3>
+          <img src="images/the-gym-power-yoga.jpg" />
+        </div>
+      </div>
     </body>
-
-</body>
+    <footer>
+      <h1 class="network">Our Network</h1>
+      <div class="network-items">
+        <div class="items-list">
+          <ul>
+            <h2>Delhi</h2>
+            <li>The Gym Pitampura</li>
+            <li>The Gym Patel Nagar</li>
+            <li>The Gym Rajouri Garden</li>
+            <li>The Gym JanakPuri</li>
+            <li>The Gym Paschim Vihar</li>
+            <li>The Gym Model Town</li>
+          </ul>
+        </div>
+        <div class="items-list">
+          <ul>
+            <h2>Delhi</h2>
+            <li>The Gym Pitampura</li>
+            <li>The Gym Patel Nagar</li>
+            <li>The Gym Rajouri Garden</li>
+            <li>The Gym JanakPuri</li>
+            <li>The Gym Paschim Vihar</li>
+            <li>The Gym Model Town</li>
+          </ul>
+        </div>
+        <div class="items-list">
+          <ul>
+            <h2>Delhi</h2>
+            <li>The Gym Pitampura</li>
+            <li>The Gym Patel Nagar</li>
+            <li>The Gym Rajouri Garden</li>
+            <li>The Gym JanakPuri</li>
+            <li>The Gym Paschim Vihar</li>
+            <li>The Gym Model Town</li>
+          </ul>
+        </div>
+        <div class="items-list">
+          <ul>
+            <h2>Delhi</h2>
+            <li>The Gym Pitampura</li>
+            <li>The Gym Patel Nagar</li>
+            <li>The Gym Rajouri Garden</li>
+            <li>The Gym JanakPuri</li>
+            <li>The Gym Paschim Vihar</li>
+            <li>The Gym Model Town</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script>
+      function toggleMenu() {
+      const menu = document.querySelector('.anchor_links');
+      menu.classList.toggle('open');
+    }
+    </script>
+  </body>
 </html>

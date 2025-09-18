@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Gym</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header>
+      <nav>
+        <img class="logo" src="images/thegym-logo.jpg" />
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="anchor_links">
+          <a href="Homepage.html">Home</a>
+          <a href="">About</a>
+          <a href="">Services</a>
+          <a href="">Our Trainers</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="bookslot.html">Book Slot</a>
+        </div>
+      </nav>
+    </header>
+    <div class="container glass">
+        <h1>📩 Contact Us</h1>
+        <form onsubmit="fun(event)">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="tel" name="phone" placeholder="Your Phone" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="contact.js"></script>
+</body>
+</html>

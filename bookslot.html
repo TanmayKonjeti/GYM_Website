@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Gym Slot</title>
+    <link rel="stylesheet" href="bookslot.css">
+</head>
+<body>
+    <header>
+      <nav>
+        <img class="logo" src="images/thegym-logo.jpg" />
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="anchor_links">
+          <a href="Homepage.html">Home</a>
+          <a href="">About</a>
+          <a href="">Services</a>
+          <a href="">Our Trainers</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="bookslot.html">Book Slot</a>
+        </div>
+      </nav>
+    </header>
+    <div class="container glass">
+        <h1>🏋️ Book Your Gym Slot</h1>
+        <form onsubmit="return fun(event);">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="number">Mobile No:</label>
+                <input type="tel" id="number" name="number" placeholder="Your Mobile NO" required>
+            </div>
+           
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="time">Time Slot:</label>
+                <select id="time" name="time" required>
+                    <option value="">Select Time Slot</option>
+                    <option>6:00 AM - 7:00 AM</option>
+                    <option>7:00 AM - 8:00 AM</option>
+                    <option>6:00 PM - 7:00 PM</option>
+                    <option>7:00 PM - 8:00 PM</option>
+                </select>
+            </div>
+           
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+</body>
+<script src="bookslot.js"></script>
+</html>

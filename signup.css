@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  background: linear-gradient(135deg, #1a1a2e, #16213e, #0b2647);
+  /* background: linear-gradient(135deg, #1a1a2e, #16213e, #0b2647); */
   color: #fff;
   display: flex;
   justify-content: center;

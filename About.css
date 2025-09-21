@@ -224,3 +224,51 @@ footer{
     gap: 20px;
   }
 }
+
+/* Tablet screens */
+@media (max-width: 1024px) {
+  .about {
+    height: 400px; /* reduce image height */
+  }
+
+  .about-text {
+    margin: 20px 60px; /* reduce margins */
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+  .about {
+    height: 300px; /* smaller image */
+  }
+
+  .about-text {
+    margin: 15px 25px; /* side spacing only */
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .about-text h2,
+  .about-text h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Extra small mobile */
+@media (max-width: 480px) {
+  .about {
+    height: 200px; /* very small image */
+  }
+
+  .about-text {
+    margin: 10px 15px;
+    font-size: 0.85rem;
+    line-height: 1.3;
+  }
+
+  .about-text h2,
+  .about-text h3 {
+    font-size: 1.1rem;
+  }
+}

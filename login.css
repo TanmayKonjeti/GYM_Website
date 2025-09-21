@@ -26,8 +26,8 @@ img {
   padding: 30px;
   border-radius: 15px;
   text-align: center;
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(40px);
   background-color: rgba(255, 255, 255, 0.1);  
   border: 1px solid rgba(255, 255, 255, 0.15);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);

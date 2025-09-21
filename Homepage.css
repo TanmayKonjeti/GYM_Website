@@ -269,6 +269,26 @@ footer{
 .items-list li {
     margin: 8px 0;      
 }
+.icons{
+  margin-top: 55px;
+  margin-left: 550px;
+  display: flex;    
+  gap: 50px;   
+}
+.icons img{
+  height: 40px;
+}
+@media (max-width: 600px) {
+  .icons {
+    gap: 20px;         
+    margin-top: 30px;
+  }
+
+  .icons img {
+    height: 30px;       
+  }
+}
+
 /* Tablet screens */
 @media (max-width: 1024px) {
   .network-items {

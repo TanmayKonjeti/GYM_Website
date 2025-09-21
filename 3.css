@@ -10,9 +10,21 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  /* background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); */
   color: #fff;
   padding: 10px 0;
+}
+
+img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  margin: 0;
+  padding: 0;
+  display: block;
 }
 
 .trial-box {

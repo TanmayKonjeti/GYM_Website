@@ -11,7 +11,7 @@ loginForm.addEventListener("submit", function (e) {
 
   if (email === savedEmail && password === savedPassword) {
     alert("Login successful!");
-    window.location.href = "Homepage.html";
+    window.location.href = "index.html";
   } else {
     alert("Invalid username or password!");
   }

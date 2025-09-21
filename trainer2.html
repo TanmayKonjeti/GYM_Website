@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="trainers.css" />
+    <title>Our Trainers</title>
+    <style>
+      /* --- Modal Styling --- */
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        inset: 0;
+        background: rgba(0,0,0,0.7);
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+      .modal-content {
+        background: #fff;
+        border-radius: 10px;
+        max-width: 800px;
+        width: 100%;
+        overflow: hidden;
+      }
+      .modal-body {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+      }
+      .modal-body img {
+        width: 250px;
+        border-radius: 8px;
+      }
+      .trainer-info {
+        flex: 1;
+        min-width: 200px;
+      }
+      .close {
+        float: right;
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+        padding: 10px;
+      }
+      @media(max-width:600px){
+        .modal-body{
+          flex-direction: column;
+          align-items: center;
+        }
+        .modal-body img{
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img class="logo" src="images/thegym-logo.jpg" />
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="anchor_links">
+          <a href="index.html">Home</a>
+          <a href="About.html">About</a>
+          <a href="trainers.html">Our Trainers</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="bookslot.html">Book Slot</a>
+          <a href="signup.html">SignUp/Signin</a>
+        </div>
+      </nav>
+    </header>
+
+    <h1>Meet Our <span>Expert Trainers</span></h1>
+    <h3>
+      Our certified fitness professionals are here to guide you on your fitness journey
+    </h3>
+
+    <div class="main-box">
+      <div class="box1" onclick="openModal('trainer1')">
+        <img class="tr1" src="images/trainer-1.jpg" alt="" />
+        <h2>Marcus Johnson</h2>
+        <h4>8 years experience</h4>
+      </div>
+      <div class="box1" onclick="openModal('trainer2')">
+        <img class="tr1" src="images/trainer7.jpg" alt="" />
+        <h2>Sarah Mitchell</h2>
+        <h4>6 years experience</h4>
+      </div>
+      <div class="box1" onclick="openModal('trainer3')">
+        <img class="tr1" src="images/trainer-3-CTlDVyNu.jpg" alt="" />
+        <h2>David Thompson</h2>
+        <h4>10 years experience</h4>
+      </div>
+    </div>
+
+    <div class="main-box">
+      <div class="box1" onclick="openModal('trainer4')">
+        <img class="tr1" src="images/trainer-4--1tTqaLZ.jpg" alt="" />
+        <h2>Lisa Chenn</h2>
+        <h4>5 years experience</h4>
+      </div>
+      <div class="box1" onclick="openModal('trainer5')">
+        <img class="tr1" src="images/trainer-5-ZDbte1uQ.jpg" alt="" />
+        <h2>Carlos Rodriguez</h2>
+        <h4>7 years experience</h4>
+      </div>
+      <div class="box1" onclick="openModal('trainer6')">
+        <img class="tr1" src="images/trainer-6-DcOtWwpU.jpg" alt="" />
+        <h2>Emma Williams</h2>
+        <h4>9 years experience</h4>
+      </div>
+    </div>
+
+    <!-- Modals for each trainer -->
+    <div id="trainer1" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('trainer1')">&times;</span>
+        <div class="modal-body">
+          <img src="images/trainer-1.jpg" />
+          <div class="trainer-info">
+            <h2>Marcus Johnson</h2>
+            <h4>8 years experience</h4>
+            <p>Marcus is a certified fitness trainer with expertise in strength training, HIIT, and nutrition coaching.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="trainer2" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('trainer2')">&times;</span>
+        <div class="modal-body">
+          <img src="images/trainer7.jpg" />
+          <div class="trainer-info">
+            <h2>Sarah Mitchell</h2>
+            <h4>6 years experience</h4>
+            <p>Sarah specializes in yoga, pilates, and flexibility training.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="trainer3" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('trainer3')">&times;</span>
+        <div class="modal-body">
+          <img src="images/trainer-3-CTlDVyNu.jpg" />
+          <div class="trainer-info">
+            <h2>David Thompson</h2>
+            <h4>10 years experience</h4>
+            <p>David is an expert in bodybuilding and strength conditioning.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="trainer4" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('trainer4')">&times;</span>
+        <div class="modal-body">
+          <img src="images/trainer-4--1tTqaLZ.jpg" />
+          <div class="trainer-info">
+            <h2>Lisa Chenn</h2>
+            <h4>5 years experience</h4>
+            <p>Lisa is passionate about Zumba and aerobics, making workouts fun.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="trainer5" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('trainer5')">&times;</span>
+        <div class="modal-body">
+          <img src="images/trainer-5-ZDbte1uQ.jpg" />
+          <div class="trainer-info">
+            <h2>Carlos Rodriguez</h2>
+            <h4>7 years experience</h4>
+            <p>Carlos is a certified personal trainer with expertise in endurance and circuit training.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="trainer6" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('trainer6')">&times;</span>
+        <div class="modal-body">
+          <img src="images/trainer-6-DcOtWwpU.jpg" />
+          <div class="trainer-info">
+            <h2>Emma Williams</h2>
+            <h4>9 years experience</h4>
+            <p>Emma is known for her functional training sessions, focusing on agility and injury prevention.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <h1 class="network">Our Network</h1>
+      <div class="network-items">
+        <!-- your footer links here -->
+      </div>
+      <div class="icons">
+        <img src="images/instagram.png">
+        <img src="images/facebook.png">
+        <img src="images/whatsapp.png">
+        <img src="images/linkedin.png">
+        <img src="images/twitter.png">
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        const menu = document.querySelector('.anchor_links');
+        menu.classList.toggle('open');
+      }
+      function openModal(id) {
+        document.getElementById(id).style.display = "flex";
+      }
+      function closeModal(id) {
+        document.getElementById(id).style.display = "none";
+      }
+      window.onclick = function(e) {
+        document.querySelectorAll(".modal").forEach(modal=>{
+          if (e.target===modal) modal.style.display="none";
+        });
+      }
+    </script>
+  </body>
+</html>

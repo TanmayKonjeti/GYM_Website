@@ -28,7 +28,7 @@
         fitness journey
       </h3>
       <div class="main-box">
-        <div class="box1">
+        <div class="box1" onclick="openModal('trainer1')">
           <img class="tr1" src="images/trainer-1.jpg" alt="" />
           <h2>Marcus Johnson</h2>
           <h4>8 years experience</h4>
@@ -38,74 +38,225 @@
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star">&#9733;</span>
-            <span class="rating-text">(/5)</span>
+            <span class="rating-text">(4.9/5)</span>
           </div>
         </div>
-        <div class="box1">
-          <img class="tr1" src="images/trainer-1.jpg" alt="" />
-          <h2>Marcus Johnson</h2>
-          <h4>8 years experience</h4>
-          <div class="fixed-rating">
-            <span class="star filled">&#9733;</span>
-            <span class="star filled">&#9733;</span>
-            <span class="star filled">&#9733;</span>
-            <span class="star filled">&#9733;</span>
-            <span class="star">&#9733;</span>
-            <span class="rating-text">(/5)</span>
+        <div id="trainer1" class="modal">
+          <div class="modal-content">
+            <span class="close" onclick="closeModal('trainer1')">&times;</span>
+            <div class="modal-body">
+              <img src="images/trainer-1.jpg" alt="Marcus Johnson" />
+              <div class="trainer-info">
+                <h2>Marcus Johnson</h2>
+                <h4>8 years experience</h4>
+                <p>
+                  Marcus is a certified fitness trainer with over 8 years of
+                  experience in strength training, HIIT, and nutrition guidance.
+                  He has helped hundreds of clients achieve their fitness goals
+                  with personalized workout programs.
+                </p>
+                <div class="fixed-rating">
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="rating-text">(4.9/5)</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="box1">
-          <img class="tr1" src="images/trainer-1.jpg" alt="" />
-          <h2>Marcus Johnson</h2>
-          <h4>8 years experience</h4>
+        <div class="box1" onclick="openModal('trainer2')">
+          <img class="tr1" src="images/trainer-2-xZ8oNl8o.jpg" alt="" />
+          <h2>Sarah Mitchell</h2>
+          <h4>6 years experience</h4>
+          <div class="fixed-rating">
+            <span class="star filled">&#9733;</span>
+            <span class="star filled">&#9733;</span>
+            <span class="star filled">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="rating-text">(3.8/5)</span>
+          </div>
+        </div>
+        <div id="trainer2" class="modal">
+          <div class="modal-content">
+            <span class="close" onclick="closeModal('trainer2')">&times;</span>
+            <div class="modal-body">
+              <img src="images/trainer-2-xZ8oNl8o.jpg" alt="Marcus Johnson" />
+              <div class="trainer-info">
+                <h2>Sarah Mitchell</h2>
+                <h4>6 years experience</h4>
+                <p>
+                  Sarah brings high energy to every session with her expertise
+                  in HIIT workouts and cardiovascular training. Her dynamic
+                  approach keeps clients motivated and engaged.
+                </p>
+                <div class="fixed-rating">
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="rating-text">(3.8/5)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="box1" onclick="openModal('trainer3')">
+          <img class="tr1" src="images/trainer-3-CTlDVyNu.jpg" alt="" />
+          <h2>David Thompson</h2>
+          <h4>10 years experience</h4>
           <div class="fixed-rating">
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star">&#9733;</span>
-            <span class="rating-text">(/5)</span>
+            <span class="rating-text">(4.5/5)</span>
+          </div>
+        </div>
+        <div id="trainer3" class="modal">
+          <div class="modal-content">
+            <span class="close" onclick="closeModal('trainer3')">&times;</span>
+            <div class="modal-body">
+              <img src="images/trainer-3-CTlDVyNu.jpg" alt="Marcus Johnson" />
+              <div class="trainer-info">
+                <h2>David Thompson</h2>
+                <h4>10 years experience</h4>
+                <p>
+                  David is a professional bodybuilder turned trainer who helps
+                  clients build impressive physiques through advanced training
+                  techniques and nutrition planning.
+                </p>
+                <div class="fixed-rating">
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="rating-text">(4.9/5)</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
       <div class="main-box">
-        <div class="box1">
-          <img class="tr1" src="images/trainer-1.jpg" alt="" />
-          <h2>Marcus Johnson</h2>
-          <h4>8 years experience</h4>
+        <div class="box1" onclick="openModal('trainer4')">
+          <img class="tr1" src="images/trainer-4--1tTqaLZ.jpg" alt="" />
+          <h2>Lisa Chen</h2>
+          <h4>5 years experience</h4>
           <div class="fixed-rating">
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star">&#9733;</span>
-            <span class="rating-text">(/5)</span>
+            <span class="rating-text">(4.6/5)</span>
           </div>
         </div>
-        <div class="box1">
-          <img class="tr1" src="images/trainer-1.jpg" alt="" />
-          <h2>Marcus Johnson</h2>
-          <h4>8 years experience</h4>
-          <div class="fixed-rating">
-            <span class="star filled">&#9733;</span>
-            <span class="star filled">&#9733;</span>
-            <span class="star filled">&#9733;</span>
-            <span class="star filled">&#9733;</span>
-            <span class="star">&#9733;</span>
-            <span class="rating-text">(/5)</span>
+        <div id="trainer4" class="modal">
+          <div class="modal-content">
+            <span class="close" onclick="closeModal('trainer4')">&times;</span>
+            <div class="modal-body">
+              <img src="images/trainer-4--1tTqaLZ.jpg" alt="Marcus Johnson" />
+              <div class="trainer-info">
+                <h2>Lisa Chen</h2>
+                <h4>5 years experience</h4>
+                <p>
+                  Lisa combines traditional yoga practices with modern fitness
+                  to improve flexibility, balance, and mental wellness. Her
+                  holistic approach benefits both body and mind.
+                </p>
+                <div class="fixed-rating">
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="rating-text">(4.6/5)</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="box1">
-          <img class="tr1" src="images/trainer-1.jpg" alt="" />
-          <h2>Marcus Johnson</h2>
-          <h4>8 years experience</h4>
+        <div class="box1" onclick="openModal('trainer5')">
+          <img class="tr1" src="images/trainer-5-ZDbte1uQ.jpg" alt="" />
+          <h2>Carlos Rodriguez</h2>
+          <h4>7 years experience</h4>
           <div class="fixed-rating">
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star filled">&#9733;</span>
             <span class="star">&#9733;</span>
-            <span class="rating-text">(/5)</span>
+            <span class="rating-text">(4.8/5)</span>
+          </div>
+        </div>
+        <div id="trainer5" class="modal">
+          <div class="modal-content">
+            <span class="close" onclick="closeModal('trainer5')">&times;</span>
+            <div class="modal-body">
+              <img src="images/trainer-5-ZDbte1uQ.jpg" alt="Marcus Johnson" />
+              <div class="trainer-info">
+                <h2>Carlos Rodriguez</h2>
+                <h4>7 years experience</h4>
+                <p>
+                  Carlos focuses on functional movement patterns that translate
+                  to real-life activities. His training improves overall
+                  athleticism and daily movement quality.
+                </p>
+                <div class="fixed-rating">
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="rating-text">(4.8/5)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="box1" onclick="openModal('trainer6')">
+          <img class="tr1" src="images/trainer-6-DcOtWwpU.jpg" alt="" />
+          <h2>Emma Williams</h2>
+          <h4>9 years experience</h4>
+          <div class="fixed-rating">
+            <span class="star filled">&#9733;</span>
+            <span class="star filled">&#9733;</span>
+            <span class="star filled">&#9733;</span>
+            <span class="star filled">&#9733;</span>
+            <span class="star">&#9733;</span>
+            <span class="rating-text">(4.9/5)</span>
+          </div>
+        </div>
+        <div id="trainer6" class="modal">
+          <div class="modal-content">
+            <span class="close" onclick="closeModal('trainer6')">&times;</span>
+            <div class="modal-body">
+              <img src="images/trainer-6-DcOtWwpU.jpg" alt="Marcus Johnson" />
+              <div class="trainer-info">
+                <h2>Emma Williams</h2>
+                <h4>9 years experience</h4>
+                <p>
+                  Emma is a former competitive athlete who brings intensity and
+                  precision to every workout. She specializes in CrossFit
+                  methodology and Olympic lifting techniques.
+                </p>
+                <div class="fixed-rating">
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star filled">&#9733;</span>
+                  <span class="star">&#9733;</span>
+                  <span class="rating-text">(4.9/5)</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -158,12 +309,30 @@
           </ul>
         </div>
       </div>
+      <div class="icons">
+        <img src="images/instagram.png" />
+        <img src="images/facebook.png" />
+        <img src="images/whatsapp.png" />
+        <img src="images/linkedin.png" />
+        <img src="images/twitter.png" />
+      </div>
     </footer>
     <script>
       function toggleMenu() {
-      const menu = document.querySelector('.anchor_links');
-      menu.classList.toggle('open');
-    }
+        const menu = document.querySelector(".anchor_links");
+        menu.classList.toggle("open");
+      }
+      function openModal(id) {
+        document.getElementById(id).style.display = "flex";
+      }
+      function closeModal(id) {
+        document.getElementById(id).style.display = "none";
+      }
+      window.onclick = function (e) {
+        document.querySelectorAll(".modal").forEach((modal) => {
+          if (e.target === modal) modal.style.display = "none";
+        });
+      };
     </script>
   </body>
 </html>

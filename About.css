@@ -294,3 +294,55 @@ footer{
     font-size: 1.1rem;
   }
 }
+/* Footer Icons - Responsive */
+.icons {
+  margin-top: 55px;
+  margin-left: 550px;  /* Desktop */
+  display: flex;
+  gap: 50px;
+}
+
+/* Icon images */
+.icons img {
+  height: 40px;  /* Desktop size */
+  transition: transform 0.3s ease;
+}
+
+.icons img:hover {
+  transform: scale(1.1); /* subtle hover effect */
+}
+
+/* Tablet screens (up to 1024px) */
+@media (max-width: 1024px) {
+  .icons {
+    margin-left: 200px;
+    gap: 40px;
+  }
+  .icons img {
+    height: 35px;
+  }
+}
+
+/* Mobile screens (up to 768px) */
+@media (max-width: 768px) {
+  .icons {
+    margin-left: 0;      /* center icons */
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+  }
+  .icons img {
+    height: 30px;
+  }
+}
+
+/* Extra small mobile (up to 480px) */
+@media (max-width: 480px) {
+  .icons {
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .icons img {
+    height: 25px;
+  }
+}

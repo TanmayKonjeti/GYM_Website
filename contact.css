@@ -62,13 +62,12 @@ nav {
     z-index: 2000;
   }
 
-  /* show when JS toggles .open */
   .anchor_links.open {
     display: flex;
   }
 
   .menu-toggle {
-    display: block; /* Show hamburger */
+    display: block; 
     z-index: 3000;
   }
 }
@@ -94,7 +93,7 @@ nav {
   }
 
   .menu-toggle {
-    display: block; /* Show hamburger */
+    display: block; 
   }
 
   nav {
@@ -107,7 +106,6 @@ nav {
   }
 }
 
-/* Mobile screens */
 @media (max-width: 480px) {
   .home-logo {
     height: 45vh;
